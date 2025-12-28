@@ -1,0 +1,113 @@
+body {
+background-image: url(./img/3373814747_w1280_h640_3373814747.webp);
+background-repeat: no-repeat;
+background-size: cover;
+
+;
+}
+.text {
+    display: flex;
+    justify-content: center ;
+    align-items: center;
+    flex-direction: column;
+  
+    font-family: "Shadows Into Light", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+
+.wrapper {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.wrapper img {
+    position: relative;
+    left: -500px;
+    width: 30%;
+    object-fit: contain;
+    transition: all 1s linear;
+}
+.poem {
+    width: 30%;
+
+  font-family: "Kablammo", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "MORF" 0;
+}
+
+
+
+@media (max-width: 1024px) {
+    .wrapper {
+        flex-direction: column;
+    }
+    .wrapper img {
+        width: 90%;
+        left: -500px;
+    }
+    .poem {
+        width: 90%;
+    }
+}
+.new {
+    display: flex;
+    justify-content: center;
+    align-items:end;
+}
+.video {
+    display: flex;
+    justify-content: center;
+}
+.new {
+    font-family: "Shadows Into Light", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.year {
+    display: flex;
+}
+ .year img {
+      width: 50%;  
+    }
+@media (max-width: 768px) {
+    .year {
+        flex-direction: column;
+    }
+    
+    .year img {
+        flex-direction: column;
+        width: 100%;
+    }
+    iframe {
+        width: 100%;
+    }
+}
+main {
+    position: relative;
+    overflow: hidden;
+}
+.snowflake_1 {
+    position: absolute;
+    top: -50%;
+    left: 45%;
+    width: 100px;
+    height: auto;
+    transition: all 5s  linear;
+    z-index: 100;
+}
+#snowflake{
+    position: absolute;
+    top: -50%;
+    left: 10%;
+    width: 100px;
+    height: auto;
+    transition: all 5s  linear;
+    z-index: 100;
+}
